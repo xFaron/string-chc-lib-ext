@@ -1,0 +1,7 @@
+Benchmark,Method,Time,MQ,EQ,States,Status
+one_token_pass,TTT,0.15,1,1,1,success
+one_token_pass,LSTAR,>10,-,-,-,timeout
+two_token_pass,TTT,0.28,1,3,1,success
+two_token_pass,LSTAR,>10,-,-,-,timeout
+three_token_pass,TTT,0.24,1,3,1,success
+three_token_pass,LSTAR,>10,-,-,-,timeout

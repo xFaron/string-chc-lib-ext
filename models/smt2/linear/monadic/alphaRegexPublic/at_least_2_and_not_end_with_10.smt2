@@ -1,0 +1,1 @@
+; w has length at least 2 and does not end with 10

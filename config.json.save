@@ -1,0 +1,54 @@
+{
+    "z3": {
+      "bin": [
+        "/usr/local/bin/z3",
+        "-in"
+      ]
+    },
+    "ostrich-forward": {
+      "bin": [
+          "/home/cs/work/ostrich/ostrich",
+          "-stringSolver=ostrich.OstrichStringTheory:+forwardPropagation",
+          "+stdin"
+      ]
+    },
+    "ostrich": {
+      "bin": [
+          "/home/cs/work/ostrich/ostrich",
+          "+stdin"
+      ]
+    },
+    "cvc5": {
+      "bin": [
+        "/home/cs/Desktop/cvc5-Linux-x86_64-shared/bin/cvc5",
+        "--incremental",
+        "--produce-models",
+        "--strings-fmf"
+      ]
+    },
+    "z3-noodler": {
+      "bin": [
+        "/Users/sword/work/z3-noodler/build/z3",
+        "model=true",
+        "-in"
+      ]
+    },
+    "z3-alpha": {
+      "bin": [
+        "/Users/sword/work/z3alpha/smtcomp24/z3bin/z3str",
+        "-in"
+      ]
+    },
+    "java" : {
+      "bin" : [
+        "java"
+      ]
+    },
+    "sfa-learner-jar" : {
+      "bin" : [
+        "lib/learning.jar"
+      ]
+    },
+    "tempdir" : "./tmp"
+
+  }

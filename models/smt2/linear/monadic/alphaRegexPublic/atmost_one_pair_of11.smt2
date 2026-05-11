@@ -1,0 +1,2 @@
+; The set of strings of 0's and 1's with 
+at most one pair of consecutive 1's

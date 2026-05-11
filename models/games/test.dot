@@ -1,0 +1,21 @@
+digraph P1 {
+    // Graph settings
+    rankdir=LR;
+    size="8,5";
+    
+    // Node definitions
+    node [shape=circle];
+    si [label="si"];
+    s0 [label="s0", shape=doublecircle]; // Accepting state
+    
+    // Initial state marker
+    start [shape=none, label=""];
+    start -> si;
+    
+    // Transitions
+    si -> s0 [label="S"];
+    s0 -> s0 [label="00"];
+    s0 -> s0 [label="01"];
+    s0 -> s0 [label="10"];
+    s0 -> s0 [label="11"];
+}

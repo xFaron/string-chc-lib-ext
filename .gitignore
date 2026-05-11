@@ -1,0 +1,14 @@
+**/res/
+config.json
+**/.idea/**
+*.pyc
+__pycache__
+.DS_Store
+tmp
+/graphs
+*.txt
+out*
+models/smt2/linear/nonmonadic/hard/*
+models/smt2/linear/nonmonadic/instance/*
+models/smt2/linear/nonmonadic/easy/*
+venv

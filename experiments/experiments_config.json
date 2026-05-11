@@ -1,0 +1,6 @@
+{
+  "python": "python3",
+  "log_file": "experiments.log",
+  "result_dir" : "res",
+  "timeout": "40"
+}
